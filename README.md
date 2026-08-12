@@ -35,7 +35,8 @@ Then visit `http://localhost:8080`.
 ## Stack
 
 - Plain HTML / CSS / JavaScript
-- Inline SVG illustrations (no external image CDN)
+- Custom illustrations generated with Grok Imagine for each joke
+- Images stored in-repo under `assets/jokes/` (no external image CDN)
 - GitHub Pages from the `main` branch root
 - MIT License
 
